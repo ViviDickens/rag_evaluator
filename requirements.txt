@@ -5,6 +5,8 @@ python-dotenv>=1,<2
 datasets>=2.19,<4
 ragas==0.2.15
 deepeval>=2.9,<3
+# deepeval 2.x passes profiles_sample_rate to sentry_sdk.init(), removed in sentry-sdk 3
+sentry-sdk<3
 langsmith>=0.3,<0.4
 langchain>=0.3,<0.4
 langchain-core>=0.3,<0.4

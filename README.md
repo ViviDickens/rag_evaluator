@@ -125,7 +125,7 @@ RAGAS uses an LLM for faithfulness and reference-based context metrics, and an e
 
 ## License
 
-No license file is currently included.
+This project is licensed under the [MIT License](LICENSE).
 
 ---
 
